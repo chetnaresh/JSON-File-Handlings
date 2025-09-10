@@ -1,0 +1,11 @@
+[ {
+  "employeeId" : 204,
+  "name" : "Sneha",
+  "department" : "Tech",
+  "address" : {
+    "street" : "Indiranagar",
+    "city" : "Bangalore",
+    "zipcode" : "560038"
+  },
+  "projects" : [ ]
+} ]
